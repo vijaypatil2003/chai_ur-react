@@ -1,0 +1,120 @@
+/*  ===========================================Add remove Value button  ===========================================*/
+
+/* Green button */
+.green {
+  color: green;
+  border: 1px solid green;
+  border-radius: 8px;
+  padding: 5px 12px;
+  background: white;
+  cursor: pointer;
+}
+
+/* Red button */
+.red {
+  color: red;
+  border: 1px solid red;
+  border-radius: 8px;
+  padding: 5px 12px;
+  background: white;
+  cursor: pointer;
+}
+
+/*  ===========================================css for info   ===========================================*/
+
+.info {
+  text-align: center;       /* center all content */
+  margin-top: 20px;
+}
+
+.info h4 {
+  display: inline;          /* inline so links appear beside it */
+  margin-right: 10px;       /* space after "Made By Vijay" */
+}
+
+.info a {
+  margin-left: 10px;        /* spacing between links */
+  text-decoration: none;    /* remove underline */
+  color: blue;
+  font-weight: bold;
+}
+
+.info a:hover {
+  text-decoration: underline;
+  color: darkblue;
+}
+
+/*  ===========================================css title and counter display   ===========================================*/
+
+.title {
+  text-align: center;
+  font-size: 2rem;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.counter-value {
+  text-align: center;
+  font-size: 1.5rem;
+  color: #16a085;
+  font-weight: bold;
+}
+
+
+
+/* Optional hover effect */
+.btn-green:hover {
+  background: green;
+  color: white;
+}
+
+.btn-red:hover {
+  background: red;
+  color: white;
+}
+
+
+
+
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
